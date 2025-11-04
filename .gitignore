@@ -1,0 +1,69 @@
+# ===================================================================
+# 1. Arquivos de Build e Dependências (MAVEN)
+# ===================================================================
+# A pasta 'target' é onde o Maven coloca todos os arquivos compilados 
+# (.class) e os pacotes (.war, .jar). Esta é a linha MAIS IMPORTANTE.
+/target/
+
+# Logs de build do Maven
+pom.xml.tag
+pom.xml.next
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+dependency-reduced-pom.xml
+
+# ===================================================================
+# 2. Arquivos de IDE (VS CODE e outros)
+# ===================================================================
+# A pasta '.vscode' armazena configurações locais do seu workspace,
+# como seus atalhos e preferências de layout.
+.vscode/
+
+# Arquivos de workspace do VS Code
+*.code-workspace
+
+# Arquivos de IDEs comuns (para caso alguém da equipe use)
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# =to-do (Extension)
+.todo
+
+# ===================================================================
+# 3. Arquivos de Runtime (JAVA)
+# ===================================================================
+# Arquivos de classe compilados (já cobertos por 'target', mas é bom ter)
+*.class
+
+# Logs de erro "HotSpot Virtual Machine"
+hs_err_pid*
+replay_pid*
+
+# ===================================================================
+# 4. Arquivos de Sistema Operacional (Windows, macOS, Linux)
+# ===================================================================
+# Cache de miniaturas do Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Arquivos de sistema do macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ===================================================================
+# 5. Logs e Arquivos Temporários
+# ===================================================================
+*.log
+*.tmp
+*.temp
